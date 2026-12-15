@@ -42,4 +42,4 @@ The first generated version had several problems, for example orders created bef
 
 ## Author
 
-Martin Dovhopiat
+Viacheslav Dovhopiat
