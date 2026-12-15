@@ -1,0 +1,501 @@
+﻿ProduktID;SKU;NazevProduktu;Kategorie;NakupniCena;ProdejniCena;SklademKs
+1;SKU-NOT-0001;Pracovní stanice AeroCore Xeon Tower;Notebooky a PC;24684.16;40049.90;230
+2;SKU-SMA-0002;Skládací telefon Pulse Flip Ultra;Smartphony;22149.46;32349.90;169
+3;SKU-PRI-0003;Nabíječka GaN Pulse 65W Dual;Příslušenství;544.02;909.90;223
+4;SKU-AUD-0004;Herní headset Pulse Tri-Mode;Audio a TV;1510.25;2399.90;89
+5;SKU-MON-0005;"Kancelářský monitor Vortex 27"" QHD USB-C";Monitory;4100.85;7159.90;200
+6;SKU-CHY-0006;IP kamera WiFi AeroCore Battery Solar;Chytrá domácnost;1377.72;2179.90;43
+7;SKU-NOT-0007;Herní PC Vortex Esport Edition;Notebooky a PC;40682.39;52309.90;114
+8;SKU-SMA-0008;Skládací telefon Krono Fold 512GB;Smartphony;15802.74;24489.90;103
+9;SKU-PRI-0009;Webkamera Vortex AutoFocus Pro;Příslušenství;1261.65;1719.90;64
+10;SKU-AUD-0010;Bluetooth reproduktor Hyperion 360° IP67;Audio a TV;2434.89;4409.90;37
+11;SKU-MON-0011;"Kancelářský monitor Pulse 27"" EyeCare";Monitory;4226.68;7299.90;246
+12;SKU-CHY-0012;IP kamera WiFi NovaTech Battery Solar;Chytrá domácnost;1796.81;3259.90;215
+13;SKU-NOT-0013;"Ultrabook Hyperion 15"" Slim";Notebooky a PC;15280.56;21339.90;108
+14;SKU-SMA-0014;"Mobilní telefon 5G Krono 6.5"" 120Hz";Smartphony;9723.58;16749.90;143
+15;SKU-PRI-0015;Bezdrátová myš AeroCore Ergonomic;Příslušenství;1160.88;1539.90;10
+16;SKU-AUD-0016;Herní headset Lumina Esport Lightweight;Audio a TV;1754.05;2569.90;87
+17;SKU-MON-0017;"Herní monitor AeroCore 34"" Ultrawide";Monitory;8421.73;13449.90;172
+18;SKU-CHY-0018;Čistička vzduchu Zenith Humidifier 2v1;Chytrá domácnost;2495.99;3999.90;234
+19;SKU-NOT-0019;"Ultrabook AeroCore 13"" OLED";Notebooky a PC;24886.64;35909.90;213
+20;SKU-SMA-0020;Skládací telefon Pulse Fold Pro;Smartphony;16662.25;27409.90;248
+21;SKU-PRI-0021;Bezdrátová myš NovaTech Ergonomic;Příslušenství;933.26;1289.90;133
+22;SKU-AUD-0022;"4K Smart TV Krono 43"" LED";Audio a TV;8276.88;11049.90;130
+23;SKU-MON-0023;"Kancelářský monitor NovaTech 27"" EyeCare";Monitory;4674.81;7869.90;220
+24;SKU-CHY-0024;IP kamera WiFi Hyperion Doorbell Cam;Chytrá domácnost;2012.05;3629.90;209
+25;SKU-NOT-0025;"Kancelářský notebook NovaTech 15.6"" FHD";Notebooky a PC;14095.01;24789.90;212
+26;SKU-SMA-0026;Skládací telefon Lumina Flip 256GB;Smartphony;16559.80;24779.90;249
+27;SKU-PRI-0027;Mechanická klávesnice AlzaPower Low-Profile Wireless;Příslušenství;2734.73;4279.90;130
+28;SKU-AUD-0028;Bluetooth reproduktor AeroCore 360° IP67;Audio a TV;3132.91;5619.90;158
+29;SKU-MON-0029;"Herní monitor Lumina 34"" Ultrawide";Monitory;11916.64;20739.90;204
+30;SKU-CHY-0030;Chytrý termostat AeroCore WiFi OpenTherm;Chytrá domácnost;1712.21;2639.90;238
+31;SKU-NOT-0031;Herní PC Vortex Tower RTX;Notebooky a PC;32992.76;50619.90;76
+32;SKU-SMA-0032;Odolný telefon Krono IP69K Armor;Smartphony;9082.82;11749.90;219
+33;SKU-PRI-0033;USB-C hub Hyperion 4K60Hz Pro;Příslušenství;2164.17;3249.90;247
+34;SKU-AUD-0034;Bezdrátová sluchátka NovaTech Studio BT;Audio a TV;5635.79;8199.90;75
+35;SKU-MON-0035;"4K grafický monitor Vortex 27"" 99% AdobeRGB";Monitory;18752.56;27619.90;122
+36;SKU-CHY-0036;IP kamera WiFi Hyperion 2K Indoor Pan/Tilt;Chytrá domácnost;1967.46;3409.90;49
+37;SKU-NOT-0037;Mini PC Zenith Pro Ryzen;Notebooky a PC;13388.43;23499.90;85
+38;SKU-SMA-0038;Smartphone AlzaPower 128GB Lite;Smartphony;9473.69;13749.90;88
+39;SKU-PRI-0039;Nabíječka GaN Zenith 100W 3-Port;Příslušenství;422.26;639.90;161
+40;SKU-AUD-0040;Bezdrátová sluchátka Lumina Lite ANC;Audio a TV;2126.75;3759.90;60
+41;SKU-MON-0041;"4K grafický monitor Hyperion 32"" HDR600";Monitory;17728.88;23009.90;203
+42;SKU-CHY-0042;Robotický vysavač Hyperion Auto-Empty Station;Chytrá domácnost;8749.48;12949.90;88
+43;SKU-NOT-0043;Herní PC Hyperion Creator X;Notebooky a PC;30135.36;38749.90;74
+44;SKU-SMA-0044;Skládací telefon Pulse Fold 512GB;Smartphony;23468.48;34829.90;142
+45;SKU-PRI-0045;Mechanická klávesnice Lumina Full-Size Brown;Příslušenství;958.88;1349.90;48
+46;SKU-AUD-0046;Bezdrátová sluchátka Vortex TWS Sport;Audio a TV;2773.03;4169.90;201
+47;SKU-MON-0047;"Herní monitor AeroCore 27"" 180Hz IPS";Monitory;8086.68;11749.90;110
+48;SKU-CHY-0048;Robotický vysavač Lumina Slim Pet;Chytrá domácnost;13361.70;22779.90;190
+49;SKU-NOT-0049;"Herní notebook Hyperion 16"" 165Hz";Notebooky a PC;24682.53;44089.90;209
+50;SKU-SMA-0050;"Mobilní telefon 5G Vortex 6.8"" Max";Smartphony;10766.06;14559.90;135
+51;SKU-PRI-0051;Nabíječka GaN NovaTech 45W Slim;Příslušenství;1000.73;1589.90;20
+52;SKU-AUD-0052;Bezdrátová sluchátka Vortex ANC Over-Ear;Audio a TV;4643.68;7589.90;21
+53;SKU-MON-0053;"Herní monitor Vortex 24.5"" 240Hz";Monitory;7843.21;10179.90;116
+54;SKU-CHY-0054;Chytrý termostat AeroCore Touch Wall;Chytrá domácnost;1739.94;2719.90;171
+55;SKU-NOT-0055;"Kancelářský notebook AeroCore 15.6"" FHD";Notebooky a PC;13103.46;16919.90;158
+56;SKU-SMA-0056;"Mobilní telefon 5G Vortex 6.1"" Compact";Smartphony;4808.82;6359.90;176
+57;SKU-PRI-0057;USB-C hub Lumina Ethernet PD;Příslušenství;2242.78;3119.90;239
+58;SKU-AUD-0058;"4K Smart TV Lumina 55"" QLED";Audio a TV;8028.72;12059.90;162
+59;SKU-MON-0059;"Kancelářský monitor Krono 27"" EyeCare";Monitory;5354.82;7689.90;202
+60;SKU-CHY-0060;IP kamera WiFi AlzaPower 4K Outdoor PoE;Chytrá domácnost;2495.06;3779.90;155
+61;SKU-NOT-0061;Mini PC NovaTech NUC Compact;Notebooky a PC;13720.83;20809.90;236
+62;SKU-SMA-0062;"Mobilní telefon 5G NordicGear 6.7"" Neo";Smartphony;7012.28;9249.90;21
+63;SKU-PRI-0063;USB-C hub Pulse Ethernet PD;Příslušenství;1074.11;1679.90;19
+64;SKU-AUD-0064;Herní headset NovaTech 7.1 Wireless;Audio a TV;3577.95;4619.90;130
+65;SKU-MON-0065;"Kancelářský monitor NovaTech 24"" IPS FHD";Monitory;2118.96;3659.90;101
+66;SKU-CHY-0066;Čistička vzduchu Pulse Humidifier 2v1;Chytrá domácnost;6904.19;8949.90;174
+67;SKU-NOT-0067;"Ultrabook Krono 14"" Pro";Notebooky a PC;22016.92;35769.90;172
+68;SKU-SMA-0068;"Mobilní telefon 5G AeroCore 6.8"" Max";Smartphony;7286.21;12049.90;80
+69;SKU-PRI-0069;Webkamera Hyperion 4K HDR;Příslušenství;996.16;1489.90;106
+70;SKU-AUD-0070;"4K Smart TV Krono 75"" MiniLED";Audio a TV;26037.57;34239.90;132
+71;SKU-MON-0071;"Kancelářský monitor NordicGear 27"" EyeCare";Monitory;2490.63;3759.90;222
+72;SKU-CHY-0072;Čistička vzduchu Vortex Pro 60m2 UV;Chytrá domácnost;1847.06;2999.90;35
+73;SKU-NOT-0073;Pracovní stanice AeroCore CAD Edition;Notebooky a PC;29775.84;46729.90;223
+74;SKU-SMA-0074;Skládací telefon NordicGear Fold 512GB;Smartphony;29703.01;42489.90;239
+75;SKU-PRI-0075;Webkamera Krono 4K HDR;Příslušenství;1061.59;1369.90;94
+76;SKU-AUD-0076;Soundbar Zenith 2.1 Dolby;Audio a TV;3787.32;6679.90;136
+77;SKU-MON-0077;"Kancelářský monitor Lumina 27"" QHD USB-C";Monitory;3739.93;5319.90;216
+78;SKU-CHY-0078;Robotický vysavač Lumina AI Vision;Chytrá domácnost;12596.73;17449.90;38
+79;SKU-NOT-0079;Herní PC NordicGear Creator X;Notebooky a PC;31358.22;56729.90;69
+80;SKU-SMA-0080;Skládací telefon NordicGear Flip Ultra;Smartphony;21542.67;30509.90;157
+81;SKU-PRI-0081;Mechanická klávesnice AlzaPower 75% Hot-Swap;Příslušenství;2038.96;2919.90;172
+82;SKU-AUD-0082;"4K Smart TV Zenith 65"" OLED";Audio a TV;9646.77;13469.90;190
+83;SKU-MON-0083;"Kancelářský monitor NovaTech 24"" Pivot";Monitory;2292.53;4109.90;40
+84;SKU-CHY-0084;Čistička vzduchu NordicGear HEPA H13 Smart;Chytrá domácnost;2742.44;4349.90;241
+85;SKU-NOT-0085;Herní PC Krono Tower RTX;Notebooky a PC;23874.60;32459.90;18
+86;SKU-SMA-0086;Skládací telefon Krono Fold Pro;Smartphony;26221.35;39589.90;227
+87;SKU-PRI-0087;Bezdrátová myš Vortex Travel BT;Příslušenství;725.93;1169.90;91
+88;SKU-AUD-0088;Soundbar NordicGear 2.1 Dolby;Audio a TV;9636.95;13919.90;7
+89;SKU-MON-0089;"Herní monitor Krono 24.5"" 240Hz";Monitory;5296.87;8359.90;156
+90;SKU-CHY-0090;Čistička vzduchu Pulse Compact Bedroom;Chytrá domácnost;4228.87;6539.90;72
+91;SKU-NOT-0091;Mini PC Vortex Office Micro;Notebooky a PC;12184.63;18969.90;168
+92;SKU-SMA-0092;Odolný telefon AeroCore Max Battery;Smartphony;7341.01;13149.90;17
+93;SKU-PRI-0093;USB-C hub Lumina 7-v-1 HDMI;Příslušenství;1496.07;2549.90;175
+94;SKU-AUD-0094;Soundbar Hyperion 2.1 Dolby;Audio a TV;5084.20;8119.90;213
+95;SKU-MON-0095;"4K grafický monitor NordicGear 27"" Hardware Cal";Monitory;19475.22;26649.90;248
+96;SKU-CHY-0096;Chytrý termostat Krono WiFi OpenTherm;Chytrá domácnost;1673.70;2989.90;125
+97;SKU-NOT-0097;"Kancelářský notebook NovaTech 14"" Business";Notebooky a PC;19762.92;26619.90;21
+98;SKU-SMA-0098;Odolný telefon Vortex Pro Thermal;Smartphony;10656.72;18259.90;132
+99;SKU-PRI-0099;Podložka pod myš AlzaPower Control M;Příslušenství;135.14;226.83;128
+100;SKU-AUD-0100;"4K Smart TV AeroCore 55"" QLED";Audio a TV;20138.17;29219.90;188
+101;SKU-MON-0101;"Herní monitor Vortex 27"" 180Hz IPS";Monitory;6151.83;8439.90;18
+102;SKU-CHY-0102;Robotický vysavač AlzaPower Slim Pet;Chytrá domácnost;12441.00;17369.90;60
+103;SKU-NOT-0103;"Herní notebook Lumina 15.6"" RTX";Notebooky a PC;34353.67;46849.90;158
+104;SKU-SMA-0104;"Mobilní telefon 5G Lumina 6.1"" Compact";Smartphony;9198.54;14759.90;235
+105;SKU-PRI-0105;USB-C hub Krono 4K60Hz Pro;Příslušenství;1481.10;2399.90;232
+106;SKU-AUD-0106;"4K Smart TV Zenith 55"" QLED";Audio a TV;19755.08;31909.90;12
+107;SKU-MON-0107;"4K grafický monitor NovaTech 27"" 99% AdobeRGB";Monitory;18283.26;31599.90;198
+108;SKU-CHY-0108;Chytrá žárovka RGB Zenith E27 1100lm;Chytrá domácnost;302.20;484.73;232
+109;SKU-NOT-0109;"Ultrabook Hyperion 14"" Carbon";Notebooky a PC;20407.05;31349.90;213
+110;SKU-SMA-0110;Odolný telefon Pulse Pro Thermal;Smartphony;8319.65;13699.90;203
+111;SKU-PRI-0111;Bezdrátová myš NovaTech Silent Pro;Příslušenství;370.09;486.29;185
+112;SKU-AUD-0112;"4K Smart TV Pulse 75"" MiniLED";Audio a TV;17680.18;26669.90;119
+113;SKU-MON-0113;"Herní monitor Hyperion 34"" Ultrawide";Monitory;12850.01;19779.90;31
+114;SKU-CHY-0114;Chytrá žárovka RGB Vortex E27 Matter;Chytrá domácnost;426.93;619.90;143
+115;SKU-NOT-0115;"Ultrabook AeroCore 14"" Pro";Notebooky a PC;18722.06;26499.90;57
+116;SKU-SMA-0116;"Mobilní telefon 5G Lumina 6.5"" 120Hz";Smartphony;3654.60;5469.90;57
+117;SKU-PRI-0117;Bezdrátová myš AeroCore Travel BT;Příslušenství;794.01;1039.90;43
+118;SKU-AUD-0118;Herní headset Zenith Pro Mic USB;Audio a TV;1987.08;2839.90;139
+119;SKU-MON-0119;"Herní monitor Krono 27"" 180Hz IPS";Monitory;14555.22;21549.90;141
+120;SKU-CHY-0120;IP kamera WiFi NordicGear 2K Indoor Pan/Tilt;Chytrá domácnost;2040.81;3679.90;61
+121;SKU-NOT-0121;"Kancelářský notebook Vortex 16"" IPS";Notebooky a PC;16096.29;21719.90;11
+122;SKU-SMA-0122;Skládací telefon Zenith Fold Pro;Smartphony;26342.19;39489.90;114
+123;SKU-PRI-0123;USB-C hub AeroCore 11-v-1 Dock;Příslušenství;606.69;1059.90;12
+124;SKU-AUD-0124;Soundbar Zenith Compact TV;Audio a TV;6874.46;10449.90;55
+125;SKU-MON-0125;"Kancelářský monitor Vortex 24"" IPS FHD";Monitory;4184.71;6349.90;33
+126;SKU-CHY-0126;Chytrý termostat AeroCore Kit 3x Hlavice;Chytrá domácnost;1864.66;2799.90;118
+127;SKU-NOT-0127;"Ultrabook NovaTech 14"" Pro";Notebooky a PC;16603.96;23059.90;180
+128;SKU-SMA-0128;Skládací telefon AeroCore Flip 256GB;Smartphony;20833.10;36119.90;149
+129;SKU-PRI-0129;Mechanická klávesnice NovaTech TKL RGB;Příslušenství;1487.45;2109.90;156
+130;SKU-AUD-0130;Bluetooth reproduktor Lumina Pocket Mini;Audio a TV;4128.91;6049.90;205
+131;SKU-MON-0131;"Kancelářský monitor Pulse 24"" Pivot";Monitory;2454.17;3419.90;88
+132;SKU-CHY-0132;IP kamera WiFi Vortex 2K Indoor Pan/Tilt;Chytrá domácnost;1103.08;1619.90;148
+133;SKU-NOT-0133;Herní PC AlzaPower Tower RTX;Notebooky a PC;15892.49;23369.90;230
+134;SKU-SMA-0134;Skládací telefon Vortex Fold Pro;Smartphony;20521.50;30069.90;72
+135;SKU-PRI-0135;Nabíječka GaN AeroCore 45W Slim;Příslušenství;1389.88;1799.90;12
+136;SKU-AUD-0136;Bezdrátová sluchátka Zenith TWS Sport;Audio a TV;1451.37;2409.90;225
+137;SKU-MON-0137;"Kancelářský monitor Krono 24"" IPS FHD";Monitory;4051.11;5699.90;183
+138;SKU-CHY-0138;Chytrý termostat NovaTech WiFi OpenTherm;Chytrá domácnost;2421.14;3629.90;147
+139;SKU-NOT-0139;"Ultrabook Lumina 15"" Slim";Notebooky a PC;16902.90;29029.90;146
+140;SKU-SMA-0140;Odolný telefon NovaTech Outdoor 5G;Smartphony;11815.83;16659.90;126
+141;SKU-PRI-0141;USB-C hub AlzaPower 7-v-1 HDMI;Příslušenství;985.67;1699.90;20
+142;SKU-AUD-0142;"4K Smart TV Zenith 43"" LED";Audio a TV;13992.80;19419.90;80
+143;SKU-MON-0143;"Herní monitor Zenith 24.5"" 240Hz";Monitory;13338.86;20189.90;93
+144;SKU-CHY-0144;Chytrá žárovka RGB NordicGear E14 Filament;Chytrá domácnost;383.51;519.90;47
+145;SKU-NOT-0145;"Herní notebook Zenith 17.3"" Ultra";Notebooky a PC;27786.02;35719.90;28
+146;SKU-SMA-0146;Odolný telefon Zenith Pro Thermal;Smartphony;9394.36;16009.90;148
+147;SKU-PRI-0147;USB-C hub Hyperion Ethernet PD;Příslušenství;973.94;1499.90;82
+148;SKU-AUD-0148;Bluetooth reproduktor Krono Party Bass;Audio a TV;953.37;1439.90;241
+149;SKU-MON-0149;"Herní monitor Hyperion 32"" Curved 165Hz";Monitory;3342.85;5089.90;140
+150;SKU-CHY-0150;IP kamera WiFi NordicGear 4K Outdoor PoE;Chytrá domácnost;2689.04;3849.90;81
+151;SKU-NOT-0151;"Ultrabook NordicGear 14"" Pro";Notebooky a PC;16827.67;24429.90;79
+152;SKU-SMA-0152;Smartphone Pulse 256GB AMOLED;Smartphony;6819.85;9339.90;158
+153;SKU-PRI-0153;Nabíječka GaN Pulse 140W Pro;Příslušenství;1400.19;1799.90;69
+154;SKU-AUD-0154;"4K Smart TV Vortex 55"" QLED";Audio a TV;20530.57;36729.90;245
+155;SKU-MON-0155;"4K grafický monitor Pulse 32"" Thunderbolt";Monitory;10678.54;15909.90;159
+156;SKU-CHY-0156;Chytrá žárovka RGB Zenith E27 Matter;Chytrá domácnost;970.39;1289.90;206
+157;SKU-NOT-0157;"Herní notebook AeroCore 15.6"" RTX";Notebooky a PC;21060.42;36679.90;76
+158;SKU-SMA-0158;Smartphone Krono 512GB Pro;Smartphony;7655.64;12869.90;205
+159;SKU-PRI-0159;Bezdrátová myš Zenith Gaming 26K DPI;Příslušenství;1235.44;1999.90;225
+160;SKU-AUD-0160;Bluetooth reproduktor AeroCore Party Bass;Audio a TV;2030.37;3349.90;106
+161;SKU-MON-0161;"4K grafický monitor Hyperion 27"" Hardware Cal";Monitory;11682.48;19609.90;77
+162;SKU-CHY-0162;Čistička vzduchu Zenith Compact Bedroom;Chytrá domácnost;1704.06;3059.90;74
+163;SKU-NOT-0163;Mini PC Krono Office Micro;Notebooky a PC;11736.09;15129.90;25
+164;SKU-SMA-0164;Odolný telefon NordicGear IP69K Armor;Smartphony;9032.08;12279.90;182
+165;SKU-PRI-0165;Bezdrátová myš Krono Silent Pro;Příslušenství;1110.89;1459.90;218
+166;SKU-AUD-0166;Bezdrátová sluchátka Krono Studio BT;Audio a TV;4502.56;6669.90;7
+167;SKU-MON-0167;"4K grafický monitor Vortex 32"" Thunderbolt";Monitory;16063.24;27379.90;170
+168;SKU-CHY-0168;Chytrý termostat Pulse Touch Wall;Chytrá domácnost;1836.61;2729.90;224
+169;SKU-NOT-0169;Pracovní stanice Lumina CAD Edition;Notebooky a PC;43327.48;58419.90;37
+170;SKU-SMA-0170;Smartphone Pulse 128GB 5G;Smartphony;12069.70;17859.90;15
+171;SKU-PRI-0171;Nabíječka GaN NordicGear 45W Slim;Příslušenství;605.40;819.90;108
+172;SKU-AUD-0172;Bluetooth reproduktor NovaTech Party Bass;Audio a TV;1634.57;2959.90;8
+173;SKU-MON-0173;"4K grafický monitor Vortex 32"" HDR600";Monitory;7371.77;11109.90;108
+174;SKU-CHY-0174;Chytrá žárovka RGB Krono GU10 Spot 3-pack;Chytrá domácnost;828.43;1089.90;237
+175;SKU-NOT-0175;Mini PC Zenith Office Micro;Notebooky a PC;8899.72;13499.90;199
+176;SKU-SMA-0176;Odolný telefon Hyperion Max Battery;Smartphony;5876.24;7599.90;143
+177;SKU-PRI-0177;Podložka pod myš NovaTech Speed L;Příslušenství;482.93;869.90;127
+178;SKU-AUD-0178;Bluetooth reproduktor AlzaPower Pocket Mini;Audio a TV;4762.53;6859.90;224
+179;SKU-MON-0179;"4K grafický monitor AeroCore 32"" HDR600";Monitory;13873.02;23429.90;213
+180;SKU-CHY-0180;Čistička vzduchu Lumina HEPA H13 Smart;Chytrá domácnost;2337.10;3039.90;223
+181;SKU-NOT-0181;Pracovní stanice NovaTech Studio Pro;Notebooky a PC;25257.91;39429.90;133
+182;SKU-SMA-0182;Smartphone Krono 256GB AMOLED;Smartphony;8975.07;14099.90;120
+183;SKU-PRI-0183;Nabíječka GaN AlzaPower 140W Pro;Příslušenství;895.53;1159.90;69
+184;SKU-AUD-0184;Bluetooth reproduktor AeroCore Pocket Mini;Audio a TV;2240.16;3589.90;94
+185;SKU-MON-0185;"Herní monitor Zenith 34"" Ultrawide";Monitory;12333.63;19589.90;95
+186;SKU-CHY-0186;Čistička vzduchu Krono HEPA H13 Smart;Chytrá domácnost;2120.38;2909.90;94
+187;SKU-NOT-0187;Pracovní stanice Vortex Xeon Tower;Notebooky a PC;21868.06;37819.90;212
+188;SKU-SMA-0188;Odolný telefon NordicGear Pro Thermal;Smartphony;4764.21;8479.90;59
+189;SKU-PRI-0189;Podložka pod myš Hyperion XL 900x400;Příslušenství;637.45;879.90;124
+190;SKU-AUD-0190;Bezdrátová sluchátka Krono Lite ANC;Audio a TV;4844.43;7559.90;119
+191;SKU-MON-0191;"4K grafický monitor Lumina 32"" HDR600";Monitory;8994.92;14739.90;217
+192;SKU-CHY-0192;Čistička vzduchu AeroCore Compact Bedroom;Chytrá domácnost;1866.73;2719.90;208
+193;SKU-NOT-0193;"Herní notebook Lumina 16"" QHD";Notebooky a PC;26516.20;36669.90;73
+194;SKU-SMA-0194;Skládací telefon Lumina Fold 512GB;Smartphony;27474.25;42099.90;84
+195;SKU-PRI-0195;Podložka pod myš Vortex Speed L;Příslušenství;220.39;300.87;64
+196;SKU-AUD-0196;Bluetooth reproduktor Vortex Pocket Mini;Audio a TV;2156.48;2819.90;170
+197;SKU-MON-0197;"Kancelářský monitor AlzaPower 24"" Pivot";Monitory;4243.74;6949.90;29
+198;SKU-CHY-0198;Robotický vysavač NordicGear LiDAR Mop;Chytrá domácnost;5454.10;9569.90;43
+199;SKU-NOT-0199;Mini PC AlzaPower Pro Ryzen;Notebooky a PC;14793.92;23159.90;204
+200;SKU-SMA-0200;"Mobilní telefon 5G Zenith 6.1"" Compact";Smartphony;7711.73;9989.90;153
+201;SKU-PRI-0201;Podložka pod myš NordicGear RGB Deskmat;Příslušenství;140.97;209.50;110
+202;SKU-AUD-0202;"4K Smart TV Lumina 75"" MiniLED";Audio a TV;24590.65;36929.90;121
+203;SKU-MON-0203;"4K grafický monitor Zenith 27"" 99% AdobeRGB";Monitory;8985.81;15739.90;66
+204;SKU-CHY-0204;Robotický vysavač Krono Slim Pet;Chytrá domácnost;5980.13;7909.90;141
+205;SKU-NOT-0205;Mini PC Pulse Pro Ryzen;Notebooky a PC;10261.43;18429.90;55
+206;SKU-SMA-0206;Skládací telefon AlzaPower Flip 256GB;Smartphony;25282.22;35119.90;165
+207;SKU-PRI-0207;Mechanická klávesnice AlzaPower Full-Size Brown;Příslušenství;2811.23;4409.90;57
+208;SKU-AUD-0208;"4K Smart TV NordicGear 55"" QLED";Audio a TV;23533.04;36059.90;161
+209;SKU-MON-0209;"4K grafický monitor Pulse 32"" HDR600";Monitory;10386.57;14299.90;120
+210;SKU-CHY-0210;Chytrý termostat NordicGear Hlavice Zigbee;Chytrá domácnost;1803.40;2599.90;214
+211;SKU-NOT-0211;Pracovní stanice Zenith CAD Edition;Notebooky a PC;23128.38;33189.90;39
+212;SKU-SMA-0212;Smartphone Vortex 128GB Lite;Smartphony;16790.18;21869.90;203
+213;SKU-PRI-0213;Podložka pod myš AeroCore RGB Deskmat;Příslušenství;506.94;859.90;237
+214;SKU-AUD-0214;Herní headset AlzaPower Esport Lightweight;Audio a TV;3128.39;4449.90;20
+215;SKU-MON-0215;"Kancelářský monitor Pulse 24"" IPS FHD";Monitory;3432.79;4529.90;175
+216;SKU-CHY-0216;Chytrá žárovka RGB Vortex E14 Filament;Chytrá domácnost;447.78;679.90;99
+217;SKU-NOT-0217;"Herní notebook NovaTech 15.6"" RTX";Notebooky a PC;28055.23;50909.90;81
+218;SKU-SMA-0218;Odolný telefon AeroCore IP69K Armor;Smartphony;9572.58;16309.90;99
+219;SKU-PRI-0219;USB-C hub Zenith Ethernet PD;Příslušenství;773.51;1339.90;232
+220;SKU-AUD-0220;Soundbar AeroCore 3.1.2 Atmos;Audio a TV;4560.18;6089.90;107
+221;SKU-MON-0221;"Herní monitor Hyperion 27"" 180Hz IPS";Monitory;10309.11;17819.90;54
+222;SKU-CHY-0222;Čistička vzduchu AeroCore Humidifier 2v1;Chytrá domácnost;7529.69;10809.90;27
+223;SKU-NOT-0223;"Kancelářský notebook Lumina 16"" IPS";Notebooky a PC;12206.50;21939.90;135
+224;SKU-SMA-0224;Smartphone AeroCore 512GB Pro;Smartphony;7010.20;10209.90;232
+225;SKU-PRI-0225;USB-C hub AlzaPower 4K60Hz Pro;Příslušenství;418.68;749.90;94
+226;SKU-AUD-0226;Bluetooth reproduktor Zenith 360° IP67;Audio a TV;825.00;1189.90;138
+227;SKU-MON-0227;"Herní monitor NovaTech 27"" 180Hz IPS";Monitory;12323.28;19939.90;182
+228;SKU-CHY-0228;Robotický vysavač Pulse LiDAR Mop;Chytrá domácnost;12015.64;18239.90;207
+229;SKU-NOT-0229;Herní PC Zenith Esport Edition;Notebooky a PC;37028.59;56339.90;75
+230;SKU-SMA-0230;Odolný telefon Zenith Outdoor 5G;Smartphony;10978.08;14449.90;15
+231;SKU-PRI-0231;Nabíječka GaN Lumina 45W Slim;Příslušenství;631.05;919.90;16
+232;SKU-AUD-0232;Bezdrátová sluchátka Pulse TWS Sport;Audio a TV;3251.14;5479.90;81
+233;SKU-MON-0233;"4K grafický monitor Lumina 27"" 99% AdobeRGB";Monitory;10662.13;14409.90;124
+234;SKU-CHY-0234;Chytrý termostat Krono Touch Wall;Chytrá domácnost;3144.94;4509.90;246
+235;SKU-NOT-0235;"Ultrabook Vortex 15"" Slim";Notebooky a PC;21679.92;36079.90;139
+236;SKU-SMA-0236;"Mobilní telefon 5G Hyperion 6.5"" 120Hz";Smartphony;9897.42;16869.90;182
+237;SKU-PRI-0237;Webkamera Lumina Stream Mic;Příslušenství;1634.06;2189.90;122
+238;SKU-AUD-0238;Bluetooth reproduktor Zenith Party Bass;Audio a TV;2759.35;4199.90;180
+239;SKU-MON-0239;"Herní monitor NordicGear 24.5"" 240Hz";Monitory;5205.24;7039.90;131
+240;SKU-CHY-0240;Chytrá žárovka RGB Lumina E14 Filament;Chytrá domácnost;378.12;619.90;194
+241;SKU-NOT-0241;"Kancelářský notebook Zenith 16"" IPS";Notebooky a PC;10661.82;16009.90;65
+242;SKU-SMA-0242;Smartphone NovaTech 256GB AMOLED;Smartphony;6402.31;9789.90;15
+243;SKU-PRI-0243;Bezdrátová myš NordicGear Silent Pro;Příslušenství;347.72;619.90;22
+244;SKU-AUD-0244;Herní headset Pulse Esport Lightweight;Audio a TV;1134.68;1579.90;15
+245;SKU-MON-0245;"Herní monitor AlzaPower 32"" Curved 165Hz";Monitory;6045.69;10789.90;76
+246;SKU-CHY-0246;Robotický vysavač NordicGear AI Vision;Chytrá domácnost;4349.91;5879.90;31
+247;SKU-NOT-0247;"Kancelářský notebook Krono 15.6"" Ryzen";Notebooky a PC;17573.53;25369.90;115
+248;SKU-SMA-0248;Skládací telefon NordicGear Flip 256GB;Smartphony;26160.97;41059.90;142
+249;SKU-PRI-0249;Webkamera Hyperion FullHD 60fps;Příslušenství;1340.81;1979.90;38
+250;SKU-AUD-0250;Bezdrátová sluchátka NordicGear Lite ANC;Audio a TV;2975.36;4239.90;242
+251;SKU-MON-0251;"4K grafický monitor Pulse 27"" Hardware Cal";Monitory;7600.93;10469.90;112
+252;SKU-CHY-0252;Čistička vzduchu Zenith Pro 60m2 UV;Chytrá domácnost;7350.67;11889.90;93
+253;SKU-NOT-0253;Herní PC Pulse Creator X;Notebooky a PC;32375.30;44799.90;174
+254;SKU-SMA-0254;Odolný telefon AeroCore Outdoor 5G;Smartphony;10425.78;16579.90;80
+255;SKU-PRI-0255;Podložka pod myš Vortex RGB Deskmat;Příslušenství;623.55;859.90;187
+256;SKU-AUD-0256;Herní headset NordicGear 7.1 Wireless;Audio a TV;2728.60;3539.90;135
+257;SKU-MON-0257;"4K grafický monitor Zenith 27"" Hardware Cal";Monitory;18037.19;29099.90;38
+258;SKU-CHY-0258;Robotický vysavač Zenith Auto-Empty Station;Chytrá domácnost;7467.60;11349.90;35
+259;SKU-NOT-0259;Pracovní stanice Zenith Workstation Z;Notebooky a PC;26619.59;40009.90;83
+260;SKU-SMA-0260;Odolný telefon Krono Max Battery;Smartphony;6240.35;8689.90;236
+261;SKU-PRI-0261;Podložka pod myš AeroCore Control M;Příslušenství;375.61;679.90;18
+262;SKU-AUD-0262;Bezdrátová sluchátka Vortex Studio BT;Audio a TV;5115.56;8859.90;74
+263;SKU-MON-0263;"4K grafický monitor AeroCore 27"" Hardware Cal";Monitory;11118.72;17029.90;70
+264;SKU-CHY-0264;Chytrá žárovka RGB Hyperion E27 1100lm;Chytrá domácnost;424.53;729.90;16
+265;SKU-NOT-0265;"Kancelářský notebook Zenith 15.6"" Ryzen";Notebooky a PC;16013.25;20619.90;77
+266;SKU-SMA-0266;"Mobilní telefon 5G NovaTech 6.7"" Neo";Smartphony;7435.34;10839.90;58
+267;SKU-PRI-0267;Bezdrátová myš Pulse Gaming 26K DPI;Příslušenství;653.65;1109.90;168
+268;SKU-AUD-0268;Soundbar Pulse 2.1 Dolby;Audio a TV;7309.74;10459.90;68
+269;SKU-MON-0269;"Herní monitor AeroCore 24.5"" 240Hz";Monitory;13400.21;20579.90;26
+270;SKU-CHY-0270;Čistička vzduchu Pulse HEPA H13 Smart;Chytrá domácnost;6199.03;8729.90;86
+271;SKU-NOT-0271;"Kancelářský notebook AeroCore 16"" IPS";Notebooky a PC;14492.27;18669.90;219
+272;SKU-SMA-0272;"Mobilní telefon 5G NovaTech 6.5"" 120Hz";Smartphony;6941.82;11279.90;56
+273;SKU-PRI-0273;Webkamera Krono FullHD 60fps;Příslušenství;1239.73;2219.90;13
+274;SKU-AUD-0274;Soundbar Vortex 2.1 Dolby;Audio a TV;2350.53;3689.90;153
+275;SKU-MON-0275;"4K grafický monitor Krono 27"" 99% AdobeRGB";Monitory;5660.15;10269.90;119
+276;SKU-CHY-0276;Robotický vysavač Krono LiDAR Mop;Chytrá domácnost;7001.82;10789.90;209
+277;SKU-NOT-0277;Mini PC Krono Silent Box;Notebooky a PC;7448.62;11919.90;149
+278;SKU-SMA-0278;Skládací telefon Vortex Flip Ultra;Smartphony;16624.11;22639.90;9
+279;SKU-PRI-0279;Mechanická klávesnice Krono Low-Profile Wireless;Příslušenství;1223.80;1909.90;34
+280;SKU-AUD-0280;Herní headset Pulse Pro Mic USB;Audio a TV;4079.58;5839.90;33
+281;SKU-MON-0281;"Kancelářský monitor Krono 27"" QHD USB-C";Monitory;4416.68;7299.90;211
+282;SKU-CHY-0282;IP kamera WiFi NovaTech 2K Indoor Pan/Tilt;Chytrá domácnost;839.93;1099.90;65
+283;SKU-NOT-0283;"Kancelářský notebook AeroCore 14"" Business";Notebooky a PC;18597.34;24589.90;55
+284;SKU-SMA-0284;"Mobilní telefon 5G Krono 6.7"" Neo";Smartphony;6199.51;8279.90;53
+285;SKU-PRI-0285;Mechanická klávesnice Krono Full-Size Brown;Příslušenství;2750.96;3589.90;151
+286;SKU-AUD-0286;Soundbar Lumina 5.1 Subwoofer;Audio a TV;6729.06;11289.90;56
+287;SKU-MON-0287;"Kancelářský monitor AlzaPower 27"" EyeCare";Monitory;4428.35;6179.90;140
+288;SKU-CHY-0288;Chytrá žárovka RGB AeroCore E14 Filament;Chytrá domácnost;820.47;1259.90;238
+289;SKU-NOT-0289;"Herní notebook Vortex 17.3"" Ultra";Notebooky a PC;29232.25;50319.90;240
+290;SKU-SMA-0290;"Mobilní telefon 5G Pulse 6.8"" Max";Smartphony;7004.12;11429.90;222
+291;SKU-PRI-0291;Nabíječka GaN Lumina 140W Pro;Příslušenství;1140.13;1609.90;221
+292;SKU-AUD-0292;Herní headset Vortex 7.1 Wireless;Audio a TV;1599.73;2169.90;11
+293;SKU-MON-0293;"Kancelářský monitor Hyperion 24"" IPS FHD";Monitory;4087.34;6629.90;247
+294;SKU-CHY-0294;IP kamera WiFi Lumina 2K Indoor Pan/Tilt;Chytrá domácnost;1440.41;2419.90;170
+295;SKU-NOT-0295;Mini PC NordicGear Pro Ryzen;Notebooky a PC;8806.56;12819.90;105
+296;SKU-SMA-0296;Skládací telefon Pulse Flip 256GB;Smartphony;25713.00;35269.90;180
+297;SKU-PRI-0297;Podložka pod myš Lumina Speed L;Příslušenství;471.74;769.90;63
+298;SKU-AUD-0298;Soundbar Pulse Compact TV;Audio a TV;9059.07;11809.90;125
+299;SKU-MON-0299;"Kancelářský monitor NordicGear 24"" IPS FHD";Monitory;3617.02;4679.90;50
+300;SKU-CHY-0300;Chytrá žárovka RGB Pulse GU10 Spot 3-pack;Chytrá domácnost;554.86;959.90;147
+301;SKU-NOT-0301;"Herní notebook Lumina 16"" 165Hz";Notebooky a PC;14764.83;25099.90;122
+302;SKU-SMA-0302;Odolný telefon Lumina IP69K Armor;Smartphony;11164.36;17919.90;178
+303;SKU-PRI-0303;USB-C hub Zenith 4K60Hz Pro;Příslušenství;1040.53;1809.90;225
+304;SKU-AUD-0304;Soundbar AlzaPower Compact TV;Audio a TV;9841.40;14189.90;185
+305;SKU-MON-0305;"4K grafický monitor NovaTech 32"" HDR600";Monitory;8570.99;13209.90;99
+306;SKU-CHY-0306;Chytrá žárovka RGB Vortex GU10 Spot 3-pack;Chytrá domácnost;254.39;374.11;214
+307;SKU-NOT-0307;Mini PC Lumina Office Micro;Notebooky a PC;9529.29;13939.90;50
+308;SKU-SMA-0308;Skládací telefon AlzaPower Fold 512GB;Smartphony;14922.06;22889.90;20
+309;SKU-PRI-0309;Webkamera Lumina AutoFocus Pro;Příslušenství;1375.81;2359.90;83
+310;SKU-AUD-0310;Soundbar Vortex Compact TV;Audio a TV;2304.39;4039.90;48
+311;SKU-MON-0311;"4K grafický monitor Lumina 27"" Hardware Cal";Monitory;7677.89;13299.90;190
+312;SKU-CHY-0312;Čistička vzduchu Krono Humidifier 2v1;Chytrá domácnost;1953.09;2699.90;217
+313;SKU-NOT-0313;Mini PC NordicGear Office Micro;Notebooky a PC;8055.48;13509.90;125
+314;SKU-SMA-0314;Skládací telefon Zenith Fold 512GB;Smartphony;15519.42;26639.90;235
+315;SKU-PRI-0315;Podložka pod myš Pulse Speed L;Příslušenství;169.33;225.58;67
+316;SKU-AUD-0316;Herní headset NovaTech Tri-Mode;Audio a TV;3582.59;4689.90;139
+317;SKU-MON-0317;"Kancelářský monitor NovaTech 27"" QHD USB-C";Monitory;3048.06;5269.90;219
+318;SKU-CHY-0318;Chytrý termostat Pulse WiFi OpenTherm;Chytrá domácnost;3617.79;4709.90;208
+319;SKU-NOT-0319;"Ultrabook Zenith 13"" OLED";Notebooky a PC;16361.74;27279.90;176
+320;SKU-SMA-0320;Skládací telefon Hyperion Flip Ultra;Smartphony;29759.34;38289.90;144
+321;SKU-PRI-0321;Mechanická klávesnice NovaTech Full-Size Brown;Příslušenství;1026.27;1649.90;106
+322;SKU-AUD-0322;Bezdrátová sluchátka Hyperion Lite ANC;Audio a TV;5688.36;7339.90;47
+323;SKU-MON-0323;"Kancelářský monitor Lumina 24"" Pivot";Monitory;2679.18;4269.90;152
+324;SKU-CHY-0324;Čistička vzduchu Hyperion Pro 60m2 UV;Chytrá domácnost;3237.72;4499.90;72
+325;SKU-NOT-0325;Herní PC Lumina Esport Edition;Notebooky a PC;23790.77;31809.90;178
+326;SKU-SMA-0326;Skládací telefon Krono Flip 256GB;Smartphony;19739.36;35569.90;16
+327;SKU-PRI-0327;Webkamera AlzaPower 4K HDR;Příslušenství;2597.91;3479.90;164
+328;SKU-AUD-0328;Herní headset Hyperion Esport Lightweight;Audio a TV;2194.88;2829.90;208
+329;SKU-MON-0329;"Kancelářský monitor Lumina 24"" IPS FHD";Monitory;2694.82;4419.90;93
+330;SKU-CHY-0330;IP kamera WiFi Hyperion 4K Outdoor PoE;Chytrá domácnost;2238.09;3309.90;133
+331;SKU-NOT-0331;Mini PC NovaTech Office Micro;Notebooky a PC;16515.99;22039.90;150
+332;SKU-SMA-0332;"Mobilní telefon 5G NordicGear 6.1"" Compact";Smartphony;4285.33;6669.90;92
+333;SKU-PRI-0333;USB-C hub Pulse 7-v-1 HDMI;Příslušenství;406.00;619.90;156
+334;SKU-AUD-0334;Soundbar Krono Compact TV;Audio a TV;11252.26;15149.90;77
+335;SKU-MON-0335;"Herní monitor NordicGear 34"" Ultrawide";Monitory;6372.85;8579.90;70
+336;SKU-CHY-0336;Čistička vzduchu Krono Compact Bedroom;Chytrá domácnost;4989.52;7849.90;48
+337;SKU-NOT-0337;Herní PC AlzaPower Creator X;Notebooky a PC;13856.99;22989.90;139
+338;SKU-SMA-0338;Smartphone Vortex 128GB 5G;Smartphony;8102.24;11499.90;57
+339;SKU-PRI-0339;USB-C hub AlzaPower Ethernet PD;Příslušenství;1364.02;1899.90;9
+340;SKU-AUD-0340;Soundbar Vortex 5.1 Subwoofer;Audio a TV;5738.60;9229.90;173
+341;SKU-MON-0341;"Herní monitor Pulse 32"" Curved 165Hz";Monitory;12032.20;15849.90;197
+342;SKU-CHY-0342;Chytrý termostat Krono Kit 3x Hlavice;Chytrá domácnost;1670.47;2289.90;226
+343;SKU-NOT-0343;Herní PC NordicGear Liquid Pro;Notebooky a PC;36663.96;51489.90;204
+344;SKU-SMA-0344;Odolný telefon AlzaPower Pro Thermal;Smartphony;11430.68;15619.90;130
+345;SKU-PRI-0345;Webkamera NovaTech 4K HDR;Příslušenství;730.60;1209.90;137
+346;SKU-AUD-0346;Soundbar Hyperion 3.1.2 Atmos;Audio a TV;9399.51;12209.90;192
+347;SKU-MON-0347;"Kancelářský monitor NordicGear 24"" Pivot";Monitory;3969.05;6969.90;201
+348;SKU-CHY-0348;Robotický vysavač NordicGear Slim Pet;Chytrá domácnost;11955.66;18249.90;223
+349;SKU-NOT-0349;Pracovní stanice Krono Xeon Tower;Notebooky a PC;27444.76;36489.90;78
+350;SKU-SMA-0350;Smartphone AeroCore 128GB 5G;Smartphony;7152.66;10739.90;231
+351;SKU-PRI-0351;Mechanická klávesnice NordicGear 75% Hot-Swap;Příslušenství;1101.14;1619.90;90
+352;SKU-AUD-0352;Bezdrátová sluchátka NovaTech ANC Over-Ear;Audio a TV;4350.63;6369.90;195
+353;SKU-MON-0353;"Herní monitor Vortex 32"" Curved 165Hz";Monitory;13780.99;20199.90;81
+354;SKU-CHY-0354;Robotický vysavač Lumina LiDAR Mop;Chytrá domácnost;15377.47;19809.90;16
+355;SKU-NOT-0355;Pracovní stanice NovaTech Workstation Z;Notebooky a PC;43804.35;62579.90;98
+356;SKU-SMA-0356;"Mobilní telefon 5G Zenith 6.5"" 120Hz";Smartphony;6352.35;9079.90;242
+357;SKU-PRI-0357;Podložka pod myš AeroCore Speed L;Příslušenství;302.23;481.22;178
+358;SKU-AUD-0358;Soundbar Hyperion 5.1 Subwoofer;Audio a TV;6471.26;10799.90;8
+359;SKU-MON-0359;"4K grafický monitor AlzaPower 27"" 99% AdobeRGB";Monitory;10742.24;16989.90;68
+360;SKU-CHY-0360;Chytrý termostat AlzaPower Touch Wall;Chytrá domácnost;3540.56;4989.90;249
+361;SKU-NOT-0361;Pracovní stanice Pulse Xeon Tower;Notebooky a PC;39028.62;52419.90;239
+362;SKU-SMA-0362;Odolný telefon NovaTech IP69K Armor;Smartphony;7325.69;10129.90;199
+363;SKU-PRI-0363;Bezdrátová myš Hyperion Silent Pro;Příslušenství;279.70;424.05;60
+364;SKU-AUD-0364;Bluetooth reproduktor AlzaPower Party Bass;Audio a TV;4484.89;6639.90;28
+365;SKU-MON-0365;"4K grafický monitor NordicGear 27"" 99% AdobeRGB";Monitory;10233.69;14929.90;29
+366;SKU-CHY-0366;Chytrá žárovka RGB Lumina E27 Matter;Chytrá domácnost;594.98;1029.90;80
+367;SKU-NOT-0367;"Herní notebook NovaTech 16"" QHD";Notebooky a PC;26817.01;41419.90;196
+368;SKU-SMA-0368;Smartphone NordicGear 256GB AMOLED;Smartphony;15265.90;19639.90;7
+369;SKU-PRI-0369;Bezdrátová myš NordicGear Travel BT;Příslušenství;616.77;869.90;157
+370;SKU-AUD-0370;Herní headset Zenith Esport Lightweight;Audio a TV;2159.99;3219.90;62
+371;SKU-MON-0371;"Kancelářský monitor Pulse 27"" QHD USB-C";Monitory;3778.23;5599.90;53
+372;SKU-CHY-0372;IP kamera WiFi Krono 2K Indoor Pan/Tilt;Chytrá domácnost;1190.42;1799.90;52
+373;SKU-NOT-0373;Pracovní stanice Hyperion Workstation Z;Notebooky a PC;26442.67;40649.90;165
+374;SKU-SMA-0374;"Mobilní telefon 5G Lumina 6.8"" Max";Smartphony;9404.59;15779.90;53
+375;SKU-PRI-0375;Webkamera AlzaPower FullHD 60fps;Příslušenství;1038.17;1489.90;126
+376;SKU-AUD-0376;Bluetooth reproduktor Hyperion Party Bass;Audio a TV;2627.08;3979.90;13
+377;SKU-MON-0377;"Herní monitor AlzaPower 27"" 180Hz IPS";Monitory;15431.46;21859.90;43
+378;SKU-CHY-0378;Chytrý termostat Hyperion Touch Wall;Chytrá domácnost;2089.36;2849.90;6
+379;SKU-NOT-0379;"Kancelářský notebook Vortex 15.6"" Ryzen";Notebooky a PC;16036.87;26539.90;34
+380;SKU-SMA-0380;Odolný telefon NordicGear Outdoor 5G;Smartphony;8129.85;12529.90;71
+381;SKU-PRI-0381;Podložka pod myš Zenith Control M;Příslušenství;291.89;387.57;246
+382;SKU-AUD-0382;Bluetooth reproduktor AlzaPower 360° IP67;Audio a TV;750.99;1349.90;61
+383;SKU-MON-0383;"4K grafický monitor NovaTech 27"" Hardware Cal";Monitory;11055.56;15409.90;246
+384;SKU-CHY-0384;Robotický vysavač Vortex Auto-Empty Station;Chytrá domácnost;3946.12;7069.90;175
+385;SKU-NOT-0385;Pracovní stanice NordicGear Workstation Z;Notebooky a PC;34099.86;47509.90;230
+386;SKU-SMA-0386;Odolný telefon Zenith Max Battery;Smartphony;10760.96;17949.90;108
+387;SKU-PRI-0387;Bezdrátová myš Zenith Silent Pro;Příslušenství;812.72;1139.90;139
+388;SKU-AUD-0388;Soundbar Lumina Compact TV;Audio a TV;9495.14;15439.90;243
+389;SKU-MON-0389;"Kancelářský monitor Vortex 24"" Pivot";Monitory;3558.29;6179.90;250
+390;SKU-CHY-0390;Robotický vysavač Vortex AI Vision;Chytrá domácnost;7249.40;9629.90;34
+391;SKU-NOT-0391;Pracovní stanice Pulse CAD Edition;Notebooky a PC;33768.74;52809.90;20
+392;SKU-SMA-0392;Odolný telefon NovaTech Max Battery;Smartphony;4726.38;8069.90;234
+393;SKU-PRI-0393;USB-C hub Zenith 11-v-1 Dock;Příslušenství;588.25;1019.90;161
+394;SKU-AUD-0394;Bluetooth reproduktor NordicGear Pocket Mini;Audio a TV;1788.10;2479.90;78
+395;SKU-MON-0395;"Kancelářský monitor AlzaPower 27"" QHD USB-C";Monitory;3828.27;6789.90;11
+396;SKU-CHY-0396;Robotický vysavač Hyperion AI Vision;Chytrá domácnost;7496.60;11029.90;195
+397;SKU-NOT-0397;Pracovní stanice AlzaPower Xeon Tower;Notebooky a PC;30095.92;42509.90;167
+398;SKU-SMA-0398;Odolný telefon Lumina Pro Thermal;Smartphony;5097.54;7849.90;232
+399;SKU-PRI-0399;USB-C hub Vortex 7-v-1 HDMI;Příslušenství;383.69;599.90;215
+400;SKU-AUD-0400;Bezdrátová sluchátka AeroCore Studio BT;Audio a TV;858.24;1389.90;137
+401;SKU-MON-0401;"4K grafický monitor AeroCore 27"" 99% AdobeRGB";Monitory;23069.80;32089.90;37
+402;SKU-CHY-0402;IP kamera WiFi Lumina Battery Solar;Chytrá domácnost;1902.81;2649.90;70
+403;SKU-NOT-0403;Mini PC Pulse Office Micro;Notebooky a PC;15150.16;20669.90;83
+404;SKU-SMA-0404;Smartphone Krono 128GB Lite;Smartphony;15237.47;24859.90;177
+405;SKU-PRI-0405;USB-C hub Hyperion 7-v-1 HDMI;Příslušenství;506.41;819.90;100
+406;SKU-AUD-0406;Bezdrátová sluchátka NovaTech TWS Sport;Audio a TV;4690.80;6679.90;63
+407;SKU-MON-0407;"4K grafický monitor Lumina 32"" Thunderbolt";Monitory;14863.52;24719.90;172
+408;SKU-CHY-0408;IP kamera WiFi AeroCore 2K Indoor Pan/Tilt;Chytrá domácnost;1827.21;2779.90;6
+409;SKU-NOT-0409;Pracovní stanice AlzaPower CAD Edition;Notebooky a PC;25406.17;35639.90;244
+410;SKU-SMA-0410;Odolný telefon Pulse Max Battery;Smartphony;10731.13;15279.90;56
+411;SKU-PRI-0411;Webkamera NovaTech AutoFocus Pro;Příslušenství;1309.11;2179.90;41
+412;SKU-AUD-0412;Bluetooth reproduktor Vortex Home Stereo;Audio a TV;2328.23;3799.90;208
+413;SKU-MON-0413;"Herní monitor Vortex 34"" Ultrawide";Monitory;12468.82;17549.90;73
+414;SKU-CHY-0414;Chytrá žárovka RGB Zenith GU10 Spot 3-pack;Chytrá domácnost;546.64;749.90;134
+415;SKU-NOT-0415;"Ultrabook Zenith 14"" Carbon";Notebooky a PC;27799.91;38229.90;84
+416;SKU-SMA-0416;Odolný telefon NovaTech Pro Thermal;Smartphony;9032.16;13599.90;101
+417;SKU-PRI-0417;Bezdrátová myš Lumina Gaming 26K DPI;Příslušenství;606.88;899.90;48
+418;SKU-AUD-0418;Herní headset AlzaPower 7.1 Wireless;Audio a TV;3379.30;5849.90;241
+419;SKU-MON-0419;"Kancelářský monitor Zenith 27"" EyeCare";Monitory;3552.87;5799.90;154
+420;SKU-CHY-0420;Chytrá žárovka RGB NordicGear E27 Matter;Chytrá domácnost;578.47;829.90;39
+421;SKU-NOT-0421;Mini PC Vortex Pro Ryzen;Notebooky a PC;15136.59;24409.90;110
+422;SKU-SMA-0422;"Mobilní telefon 5G Pulse 6.1"" Compact";Smartphony;6233.47;9619.90;149
+423;SKU-PRI-0423;Podložka pod myš Krono RGB Deskmat;Příslušenství;375.28;599.90;135
+424;SKU-AUD-0424;Bezdrátová sluchátka NordicGear TWS Sport;Audio a TV;4463.35;5959.90;205
+425;SKU-MON-0425;"4K grafický monitor Hyperion 32"" Thunderbolt";Monitory;19089.71;29249.90;240
+426;SKU-CHY-0426;Chytrá žárovka RGB Lumina E27 1100lm;Chytrá domácnost;258.91;343.67;132
+427;SKU-NOT-0427;Pracovní stanice Vortex Studio Pro;Notebooky a PC;29513.15;49029.90;164
+428;SKU-SMA-0428;Skládací telefon Zenith Flip 256GB;Smartphony;24022.60;35169.90;129
+429;SKU-PRI-0429;Nabíječka GaN Krono 140W Pro;Příslušenství;655.01;999.90;93
+430;SKU-AUD-0430;Herní headset Vortex Pro Mic USB;Audio a TV;1781.02;2459.90;57
+431;SKU-MON-0431;"Herní monitor NovaTech 34"" Ultrawide";Monitory;11849.79;16719.90;61
+432;SKU-CHY-0432;Čistička vzduchu Hyperion HEPA H13 Smart;Chytrá domácnost;4976.17;7759.90;244
+433;SKU-NOT-0433;"Ultrabook NovaTech 14"" Carbon";Notebooky a PC;33452.08;43649.90;87
+434;SKU-SMA-0434;Smartphone Lumina 128GB 5G;Smartphony;14545.20;24399.90;79
+435;SKU-PRI-0435;Bezdrátová myš Krono Ergonomic;Příslušenství;1711.06;2289.90;192
+436;SKU-AUD-0436;Bezdrátová sluchátka AlzaPower Studio BT;Audio a TV;3894.78;5939.90;13
+437;SKU-MON-0437;"4K grafický monitor NovaTech 32"" Thunderbolt";Monitory;6505.65;11559.90;46
+438;SKU-CHY-0438;Robotický vysavač Pulse Slim Pet;Chytrá domácnost;10712.16;15989.90;184
+439;SKU-NOT-0439;Pracovní stanice AeroCore Studio Pro;Notebooky a PC;47900.61;64129.90;195
+440;SKU-SMA-0440;Smartphone NordicGear 512GB Pro;Smartphony;9083.68;15269.90;219
+441;SKU-PRI-0441;Bezdrátová myš Lumina Ergonomic;Příslušenství;1766.12;2339.90;241
+442;SKU-AUD-0442;"4K Smart TV Vortex 75"" MiniLED";Audio a TV;12846.64;18649.90;222
+443;SKU-MON-0443;"Kancelářský monitor AeroCore 27"" EyeCare";Monitory;3976.93;5909.90;40
+444;SKU-CHY-0444;Chytrá žárovka RGB AlzaPower E27 Matter;Chytrá domácnost;615.39;1029.90;30
+445;SKU-NOT-0445;Herní PC Krono Liquid Pro;Notebooky a PC;33710.64;54559.90;90
+446;SKU-SMA-0446;"Mobilní telefon 5G Lumina 6.7"" Neo";Smartphony;5550.35;7429.90;22
+447;SKU-PRI-0447;USB-C hub AeroCore 7-v-1 HDMI;Příslušenství;1924.16;2649.90;174
+448;SKU-AUD-0448;Bezdrátová sluchátka Pulse Studio BT;Audio a TV;6034.40;7909.90;75
+449;SKU-MON-0449;"Kancelářský monitor AeroCore 24"" IPS FHD";Monitory;3822.21;5929.90;54
+450;SKU-CHY-0450;Robotický vysavač AlzaPower LiDAR Mop;Chytrá domácnost;3523.48;6289.90;105
+451;SKU-NOT-0451;Mini PC AeroCore Pro Ryzen;Notebooky a PC;15166.20;20379.90;225
+452;SKU-SMA-0452;Odolný telefon Hyperion Outdoor 5G;Smartphony;12853.01;17669.90;160
+453;SKU-PRI-0453;Mechanická klávesnice Pulse Full-Size Brown;Příslušenství;2275.04;3179.90;40
+454;SKU-AUD-0454;"4K Smart TV NordicGear 75"" MiniLED";Audio a TV;8442.45;12549.90;113
+455;SKU-MON-0455;"Herní monitor Lumina 32"" Curved 165Hz";Monitory;3468.06;5889.90;225
+456;SKU-CHY-0456;Čistička vzduchu Pulse Pro 60m2 UV;Chytrá domácnost;4411.89;7389.90;169
+457;SKU-NOT-0457;Pracovní stanice Hyperion Xeon Tower;Notebooky a PC;24606.76;35219.90;86
+458;SKU-SMA-0458;Odolný telefon AlzaPower Outdoor 5G;Smartphony;12338.82;18629.90;76
+459;SKU-PRI-0459;Nabíječka GaN AlzaPower 45W Slim;Příslušenství;565.73;999.90;7
+460;SKU-AUD-0460;Herní headset Krono Pro Mic USB;Audio a TV;2454.20;4229.90;164
+461;SKU-MON-0461;"4K grafický monitor Vortex 27"" Hardware Cal";Monitory;21626.89;31739.90;145
+462;SKU-CHY-0462;Chytrý termostat Zenith WiFi OpenTherm;Chytrá domácnost;1409.38;1999.90;236
+463;SKU-NOT-0463;"Kancelářský notebook Pulse 15.6"" Ryzen";Notebooky a PC;13989.84;22899.90;114
+464;SKU-SMA-0464;Skládací telefon AeroCore Fold Pro;Smartphony;25496.61;41619.90;102
+465;SKU-PRI-0465;Bezdrátová myš Zenith Travel BT;Příslušenství;1426.82;2139.90;54
+466;SKU-AUD-0466;Soundbar AeroCore 2.1 Dolby;Audio a TV;10158.05;14489.90;239
+467;SKU-MON-0467;"4K grafický monitor Krono 32"" HDR600";Monitory;23206.40;32299.90;148
+468;SKU-CHY-0468;Robotický vysavač AlzaPower Auto-Empty Station;Chytrá domácnost;7702.99;11789.90;224
+469;SKU-NOT-0469;Mini PC Hyperion NUC Compact;Notebooky a PC;10196.80;14449.90;169
+470;SKU-SMA-0470;Odolný telefon NordicGear Max Battery;Smartphony;8145.38;12359.90;242
+471;SKU-PRI-0471;Mechanická klávesnice Vortex Full-Size Brown;Příslušenství;1822.08;2769.90;210
+472;SKU-AUD-0472;Herní headset NordicGear Tri-Mode;Audio a TV;2317.66;3269.90;15
+473;SKU-MON-0473;"Herní monitor Zenith 32"" Curved 165Hz";Monitory;11213.62;18859.90;42
+474;SKU-CHY-0474;Robotický vysavač NovaTech AI Vision;Chytrá domácnost;15193.04;20949.90;239
+475;SKU-NOT-0475;"Herní notebook Vortex 15.6"" RTX";Notebooky a PC;28898.74;41949.90;123
+476;SKU-SMA-0476;"Mobilní telefon 5G Zenith 6.8"" Max";Smartphony;7226.06;9299.90;168
+477;SKU-PRI-0477;Webkamera Pulse Stream Mic;Příslušenství;2048.17;3049.90;137
+478;SKU-AUD-0478;Soundbar Lumina 2.1 Dolby;Audio a TV;13738.86;18959.90;138
+479;SKU-MON-0479;"Kancelářský monitor AeroCore 27"" QHD USB-C";Monitory;2587.99;3669.90;13
+480;SKU-CHY-0480;IP kamera WiFi Zenith Doorbell Cam;Chytrá domácnost;1194.92;2149.90;69
+481;SKU-NOT-0481;"Ultrabook AlzaPower 15"" Slim";Notebooky a PC;25515.32;43969.90;83
+482;SKU-SMA-0482;Odolný telefon Vortex Max Battery;Smartphony;8643.37;14669.90;124
+483;SKU-PRI-0483;Webkamera AeroCore FullHD 60fps;Příslušenství;1122.61;1479.90;31
+484;SKU-AUD-0484;"4K Smart TV Hyperion 55"" QLED";Audio a TV;25195.92;32609.90;207
+485;SKU-MON-0485;"Kancelářský monitor NordicGear 27"" QHD USB-C";Monitory;4659.57;7909.90;63
+486;SKU-CHY-0486;Chytrý termostat AlzaPower Hlavice Zigbee;Chytrá domácnost;2400.21;3489.90;149
+487;SKU-NOT-0487;"Kancelářský notebook NovaTech 15.6"" Ryzen";Notebooky a PC;12939.04;18489.90;119
+488;SKU-SMA-0488;Smartphone Hyperion 512GB Pro;Smartphony;14605.32;24619.90;116
+489;SKU-PRI-0489;Webkamera AlzaPower Stream Mic;Příslušenství;1748.85;2679.90;12
+490;SKU-AUD-0490;Bezdrátová sluchátka Krono TWS Sport;Audio a TV;3662.60;5649.90;55
+491;SKU-MON-0491;"Herní monitor NovaTech 32"" Curved 165Hz";Monitory;8448.14;11329.90;107
+492;SKU-CHY-0492;Čistička vzduchu NovaTech HEPA H13 Smart;Chytrá domácnost;8768.68;11469.90;120
+493;SKU-NOT-0493;Pracovní stanice NordicGear CAD Edition;Notebooky a PC;24363.57;38329.90;62
+494;SKU-SMA-0494;"Mobilní telefon 5G Pulse 6.7"" Neo";Smartphony;4405.12;7469.90;96
+495;SKU-PRI-0495;Nabíječka GaN NovaTech 65W Dual;Příslušenství;549.28;809.90;154
+496;SKU-AUD-0496;"4K Smart TV NovaTech 55"" QLED";Audio a TV;31387.76;44539.90;182
+497;SKU-MON-0497;"Kancelářský monitor AeroCore 24"" Pivot";Monitory;4051.39;5339.90;120
+498;SKU-CHY-0498;Chytrý termostat Hyperion Hlavice Zigbee;Chytrá domácnost;3623.95;5039.90;140
+499;SKU-NOT-0499;"Herní notebook Zenith 15.6"" RTX";Notebooky a PC;22832.83;32489.90;24
+500;SKU-SMA-0500;Smartphone NovaTech 128GB Lite;Smartphony;13034.59;17179.90;173
