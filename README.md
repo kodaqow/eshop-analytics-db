@@ -2,6 +2,23 @@
 
 A sample e-shop database for Microsoft SQL Server with 31,000 AI-generated records. I made it as a school project (Artificial Intelligence – Data Generation). The data is synthetic and meant for practicing analytical SQL queries and working with the same data in Excel.
 
+## Project structure
+
+```
+eshop-analytics-db/
+├── README.md
+├── sql/
+│   ├── dovhopiat_schema.sql
+│   └── dovhopiat_seed_data.sql
+├── csv/
+│   ├── Zakaznici.csv
+│   ├── Produkty.csv
+│   ├── Objednavky.csv
+│   └── PolozkyObjednavky.csv
+└── docs/
+    └── dovhopiat_report_problemu.txt
+```
+
 ## Contents
 
 | Path | Description |
