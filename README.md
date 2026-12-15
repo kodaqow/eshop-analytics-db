@@ -1,4 +1,4 @@
-# eshop-analytics-db
+# E-shop analytics
 
 A sample e-shop database for Microsoft SQL Server with 31,000 AI-generated records. I made it as a school project (Artificial Intelligence – Data Generation). The data is synthetic and meant for practicing analytical SQL queries and working with the same data in Excel.
 
