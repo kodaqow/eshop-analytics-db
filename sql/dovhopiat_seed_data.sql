@@ -12,16 +12,8 @@
 -- ============================================================================
 -- 0. STRUKTURA DATABAZE (stejna jako v dovhopiat_schema.sql)
 -- ============================================================================
-IF DB_ID(N'EshopAnalytikaDB') IS NULL
-BEGIN
-    CREATE DATABASE EshopAnalytikaDB COLLATE Czech_CI_AS;
-END
-GO
 
-USE EshopAnalytikaDB;
-GO
-
-SET NOCOUNT ON;
+USE DovhopiatViacheslav;
 GO
 
 -- Odstraneni existujicich tabulek (v opacnem poradi kvuli cizim klicum)
