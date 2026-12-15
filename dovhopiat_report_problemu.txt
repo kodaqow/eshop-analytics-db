@@ -1,0 +1,91 @@
+UMĚLÁ INTELIGENCE – GENEROVÁNÍ DAT
+Report nalezených problémů v databázi a jejich oprav
+Autor: Martin Dovhopiat
+Téma: e-shop (databáze EshopAnalytikaDB, Microsoft SQL Server a Excel)
+
+Rozsah dat: 500 zákazníků, 500 produktů, 10 000 objednávek, 20 000 položek objednávek.
+Referenční datum pro stavy objednávek: 2026-12-10.
+
+Níže jsou problémy, které se objevily v první verzi databáze (schéma i vygenerovaná
+data). Ve všech případech je v odevzdaných souborech už oprava.
+
+
+A) PROBLÉMY V DATECH
+--------------------------------------------------------------------------------------------------
+ #  Tabulka.sloupec                          Problém                                                            Oprava
+--------------------------------------------------------------------------------------------------
+ 1  Objednavky.DatumObjednavky               3 070 objednávek (30,7 %, u 347 z 500 zákazníků) vzniklo            Datum objednávky je u všech 10 000
+    Zakaznici.DatumRegistrace                dřív, než se zákazník zaregistroval, nejvíc o 907 dní               objednávek >= DatumRegistrace.
+                                             (ObjednavkaID 1 a ZakaznikID 165).
+ 2  Objednavky.ObjednavkaID                  ID neodpovídala času vzniku (5 042 inverzí). Např. objednávka       Objednávky 1–10000 jsou seřazené
+                                             1 byla z června 2024, objednávka 3 z ledna 2026.                    chronologicky.
+ 3  Objednavky.StavObjednavky                1 746 starých objednávek (2024 až říjen 2026) bylo pořád ve         Stavy odpovídají stáří objednávky.
+                                             stavu Zpracovává se nebo Odesláno (např. ObjednavkaID 38             Otevřené stavy mají jen nejnovější
+                                             z 2024-07-06).                                                      objednávky.
+ 4  Produkty.SklademKs                       ProduktID 288 a 292 měly sklad 0 ks, přesto byly v 16 položkách     Sklad pokrývá všechny rozpracované
+                                             aktivních objednávek. U 9 produktů byla rezervace větší než sklad.  objednávky.
+ 5  Zakaznici.Jmeno, Prijmeni,               122 záznamů se shodným jménem a příjmením. 4 páry (8 záznamů)       500 unikátních kombinací jména a
+    Mesto, PSC                               měly shodné i město a PSČ (např. Martin Jelínek, Opava 74601,       příjmení, rod jména a příjmení
+                                             ZakaznikID 169 a 381).                                              sedí, město odpovídá PSČ.
+ 6  Produkty.NazevProduktu,                  96 produktů (45 modelových řad) se stejným názvem, které se lišily  Každý produkt má unikátní model
+    Produkty.ProdejniCena                    jen trojčíslím na konci a velmi rozdílnou cenou (4K Smart TV        a cenu podle typu zboží.
+                                             Hyperion Max 290 za 7 250 Kč a Max 374 za 24 382 Kč). Ceny
+                                             nerespektovaly typ zboží: chytrá žárovka 13 363 Kč, podložka pod
+                                             myš 4 367 Kč, 4K TV 2 402 Kč.
+ 7  Zakaznici.Segment,                       Segmenty B2C, VIP a B2B se v objednávkách nijak nelišily            VIP má slevu 5 %, B2B 8 % a vyšší
+    PolozkyObjednavky.JednotkovaCena         (stejné ceny, žádné slevy).                                         odběr kusů.
+ 8  Objednavky.PlatebniMetoda,               Dobírka se objevovala i u objednávek nad 250 000 Kč (786           Dobírka jen do 30 000 Kč.
+    Objednavky.CelkovaCastka                 objednávek na dobírku nad 30 000 Kč).
+ 9  Objednavky.StavObjednavky,               Hodnoty bez jednotné české diakritiky.                              Sjednocené hodnoty (Doručeno,
+    Objednavky.PlatebniMetoda                                                                                    Zrušeno, Karta online, ...).
+
+
+B) PROBLÉMY VE SCHÉMATU
+--------------------------------------------------------------------------------------------------
+ #  Tabulka.sloupec                          Problém                                                            Oprava
+--------------------------------------------------------------------------------------------------
+10  Produkty.SKU                             Sloupec VARCHAR(20) a databáze bez české kolace. 83 produktů        Kolace Czech_CI_AS, typ NVARCHAR(20)
+                                             z Příslušenství mělo SKU s diakritikou (SKU-PŘÍ-0003 až -0495),     a ASCII kódy SKU-PRI-0003 až
+                                             která by se na serveru s výchozí kolací poškodila.                  SKU-PRI-0495.
+11  Produkty.ProdejniCena,                   Nebylo omezení, které hlídá kladnou marži, šlo vložit ztrátové      CHECK (ProdejniCena >= NakupniCena).
+    Produkty.NakupniCena                     zboží.
+12  PolozkyObjednavky.ObjednavkaID,          Šlo vložit stejný produkt do jedné objednávky dvakrát jako dva      UNIQUE (ObjednavkaID, ProduktID).
+    PolozkyObjednavky.ProduktID              řádky.
+13  Zakaznici.PSC, Email, Segment            Chyběly kontroly formátu a povolených hodnot.                       CHECK na formát PSČ (5 číslic),
+    Objednavky.StavObjednavky,                                                                                   formát e-mailu a výčty hodnot
+    Objednavky.PlatebniMetoda                                                                                    pro Segment, Stav a Platební metodu.
+14  Objednavky.ZakaznikID,                   Cizí klíče a datum objednávky neměly indexy, takže JOIN a           Čtyři neklastrované indexy
+    Objednavky.DatumObjednavky,              GROUP BY v analytických dotazech byly pomalé.                       (IX_Objednavky_ZakaznikID,
+    PolozkyObjednavky.ObjednavkaID,                                                                              IX_Objednavky_DatumObjednavky,
+    PolozkyObjednavky.ProduktID                                                                                  IX_PolozkyObjednavky_ObjednavkaID,
+                                                                                                                 IX_PolozkyObjednavky_ProduktID).
+
+
+C) STAV PŘED A PO OPRAVĚ
+--------------------------------------------------------------------------------------------------
+Kontrolovaný parametr                                            Před opravou    Po opravě
+--------------------------------------------------------------------------------------------------
+Objednávky vytvořené před registrací zákazníka                          3 070           0
+Časové inverze v pořadí ObjednavkaID                                    5 042           0
+Historické objednávky stále rozpracované nebo odeslané                  1 746           0
+Produkty s nedostatkem skladu pro rozpracované objednávky                   9           0
+Duplicitní osoby (Jmeno + Prijmeni + Mesto)                                 8           0
+Duplicitní modelové názvy produktů                                         96           0
+SKU s českou diakritikou ve sloupci VARCHAR                                83           0
+Objednávky na dobírku nad 30 000 Kč                                       786           0
+NULL hodnoty a sirotčí cizí klíče                                           0           0
+Nesoulad CelkovaCastka a součtu položek                                     0           0
+
+
+D) ODEVZDANÉ SOUBORY
+--------------------------------------------------------------------------------------------------
+dovhopiat_seed_data.sql       Kompletní skript: vytvoření databáze a tabulek (DDL), vložení dat (DML),
+                              na konci kontrolní dotazy. Jde spustit samostatně v SSMS.
+dovhopiat_schema.sql          Jen struktura databáze (DDL), stejná jako úvod seed skriptu.
+dovhopiat_eshop_csv.zip       Stejná data jako CSV pro Excel: Zakaznici.csv, Produkty.csv, Objednavky.csv,
+                              PolozkyObjednavky.csv (UTF-8 s BOM, oddělovač středník).
+dovhopiat_report_problemu.txt Tento report.
+
+Poznámka k Excelu: čísla v CSV mají desetinnou tečku. V české verzi Excelu je nejlepší
+soubory načíst přes Data > Z textu/CSV a nastavit oddělovač středník a desetinnou tečku,
+jinak se čísla mohou načíst jako text.
