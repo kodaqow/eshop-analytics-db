@@ -23,7 +23,7 @@ GO
 
 -- 1. Tabulka Zakaznici (500 zaznamu)
 CREATE TABLE dbo.Zakaznici (
-    ZakaznikID INT NOT NULL CONSTRAINT PK_Zakaznici PRIMARY KEY,
+    ZakaznikID SMALLINT NOT NULL CONSTRAINT PK_Zakaznici PRIMARY KEY,
     Jmeno NVARCHAR(50) NOT NULL,
     Prijmeni NVARCHAR(50) NOT NULL,
     Email NVARCHAR(120) NOT NULL CONSTRAINT UQ_Zakaznici_Email UNIQUE,
@@ -39,13 +39,13 @@ GO
 
 -- 2. Tabulka Produkty (500 zaznamu)
 CREATE TABLE dbo.Produkty (
-    ProduktID INT NOT NULL CONSTRAINT PK_Produkty PRIMARY KEY,
+    ProduktID SMALLINT NOT NULL CONSTRAINT PK_Produkty PRIMARY KEY,
     SKU NVARCHAR(20) NOT NULL CONSTRAINT UQ_Produkty_SKU UNIQUE,
     NazevProduktu NVARCHAR(120) NOT NULL CONSTRAINT UQ_Produkty_Nazev UNIQUE,
     Kategorie NVARCHAR(60) NOT NULL,
     NakupniCena DECIMAL(10, 2) NOT NULL CONSTRAINT CK_Produkty_NakupniCena CHECK (NakupniCena >= 0),
     ProdejniCena DECIMAL(10, 2) NOT NULL CONSTRAINT CK_Produkty_ProdejniCena CHECK (ProdejniCena >= 0),
-    SklademKs INT NOT NULL CONSTRAINT CK_Produkty_SklademKs CHECK (SklademKs >= 0),
+    SklademKs SMALLINT NOT NULL CONSTRAINT CK_Produkty_SklademKs CHECK (SklademKs >= 0),
     CONSTRAINT CK_Produkty_Marze CHECK (ProdejniCena >= NakupniCena),
     CONSTRAINT CK_Produkty_Kategorie CHECK (Kategorie IN (
         N'Notebooky a PC', N'Smartphony', N'Příslušenství',
@@ -56,8 +56,8 @@ GO
 
 -- 3. Tabulka Objednavky (10 000 zaznamu)
 CREATE TABLE dbo.Objednavky (
-    ObjednavkaID INT NOT NULL CONSTRAINT PK_Objednavky PRIMARY KEY,
-    ZakaznikID INT NOT NULL,
+    ObjednavkaID SMALLINT NOT NULL CONSTRAINT PK_Objednavky PRIMARY KEY,
+    ZakaznikID SMALLINT NOT NULL,
     DatumObjednavky DATETIME2(0) NOT NULL,
     StavObjednavky NVARCHAR(30) NOT NULL,
     PlatebniMetoda NVARCHAR(40) NOT NULL,
@@ -74,10 +74,10 @@ GO
 
 -- 4. Tabulka PolozkyObjednavky (20 000 zaznamu)
 CREATE TABLE dbo.PolozkyObjednavky (
-    PolozkaID INT NOT NULL CONSTRAINT PK_PolozkyObjednavky PRIMARY KEY,
-    ObjednavkaID INT NOT NULL,
-    ProduktID INT NOT NULL,
-    Mnozstvi INT NOT NULL CONSTRAINT CK_PolozkyObjednavky_Mnozstvi CHECK (Mnozstvi > 0),
+    PolozkaID SMALLINT NOT NULL CONSTRAINT PK_PolozkyObjednavky PRIMARY KEY,
+    ObjednavkaID SMALLINT NOT NULL,
+    ProduktID SMALLINT NOT NULL,
+    Mnozstvi SMALLINT NOT NULL CONSTRAINT CK_PolozkyObjednavky_Mnozstvi CHECK (Mnozstvi > 0),
     JednotkovaCena DECIMAL(10, 2) NOT NULL CONSTRAINT CK_PolozkyObjednavky_Cena CHECK (JednotkovaCena >= 0),
     CONSTRAINT FK_PolozkyObjednavky_Objednavky FOREIGN KEY (ObjednavkaID) REFERENCES dbo.Objednavky(ObjednavkaID),
     CONSTRAINT FK_PolozkyObjednavky_Produkty FOREIGN KEY (ProduktID) REFERENCES dbo.Produkty(ProduktID),
