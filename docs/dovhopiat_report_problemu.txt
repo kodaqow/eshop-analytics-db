@@ -1,6 +1,6 @@
 UMĚLÁ INTELIGENCE – GENEROVÁNÍ DAT
 Report nalezených problémů v databázi a jejich oprav
-Autor: Martin Dovhopiat
+Autor: Viacheslav Dovhopiat
 Téma: e-shop (databáze EshopAnalytikaDB, Microsoft SQL Server a Excel)
 
 Rozsah dat: 500 zákazníků, 500 produktů, 10 000 objednávek, 20 000 položek objednávek.

@@ -1,6 +1,6 @@
 ﻿-- ============================================================================
 -- Umela inteligence - Generovani dat (Microsoft SQL Server)
--- Autor: Martin Dovhopiat
+-- Autor: Viacheslav Dovhopiat
 -- Soubor: dovhopiat_schema.sql (DDL - struktura databaze, omezeni a indexy)
 -- Tema: E-shop (analyticka prodejna data)
 -- Navrh schematu (opravena verze):

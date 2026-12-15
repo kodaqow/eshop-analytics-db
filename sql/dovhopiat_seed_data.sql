@@ -1,7 +1,7 @@
 ﻿-- ============================================================================
 -- Umela inteligence - Generovani dat (Microsoft SQL Server)
 -- Soubor: dovhopiat_seed_data.sql
--- Autor: Martin Dovhopiat
+-- Autor: Viacheslav Dovhopiat
 -- Tema: E-shop (analyticka prodejni data)
 -- Obsah: kompletni skript - struktura databaze (DDL) a nasledne vlozeni dat (DML)
 -- Rozsah: 500 zakazniku, 500 produktu, 10 000 objednavek, 20 000 polozek
