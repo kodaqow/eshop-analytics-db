@@ -34,12 +34,12 @@ The database is called `EshopAnalytikaDB` and uses the `Czech_CI_AS` collation.
 
 | Table | Rows | What it holds |
 |---|---|---|
-| `Zakaznici` | 500 | Customers with city, ZIP code and segment (B2C, VIP, B2B) |
-| `Produkty` | 500 | Products in six categories with purchase price, selling price and stock |
-| `Objednavky` | 10,000 | Orders from 2024-01-01 to 2026-12-10 with status and payment method |
-| `PolozkyObjednavky` | 20,000 | Order items (product, quantity, unit price) |
+| `ESH_Zakaznici` | 500 | Customers with city, ZIP code and segment (B2C, VIP, B2B) |
+| `ESH_Produkty` | 500 | Products in six categories with purchase price, selling price and stock |
+| `ESH_Objednavky` | 10,000 | Orders from 2024-01-01 to 2026-12-10 with status and payment method |
+| `ESH_PolozkyObjednavky` | 20,000 | Order items (product, quantity, unit price) |
 
-Relations: `Objednavky.ZakaznikID` points to `Zakaznici`, `PolozkyObjednavky.ObjednavkaID` points to `Objednavky` and `PolozkyObjednavky.ProduktID` points to `Produkty`. The schema also has CHECK constraints (ZIP code format, email, allowed statuses and payment methods, non-negative margin), a UNIQUE constraint on order item pairs and indexes on the foreign keys.
+Relations: `ESH_Objednavky.ZakaznikID` points to `ESH_Zakaznici`, `ESH_PolozkyObjednavky.ObjednavkaID` points to `ESH_Objednavky` and `ESH_PolozkyObjednavky.ProduktID` points to `ESH_Produkty`. The schema also has CHECK constraints (ZIP code format, email, allowed statuses and payment methods, non-negative margin), a UNIQUE constraint on order item pairs and indexes on the foreign keys.
 
 ## How to run
 
